@@ -1,0 +1,1 @@
+1. 🔗 ყველა კლასგარეშე შეხვედრის playlist-ი: [https://youtube.com/playlist?list=PL6JFtcwcubrSg5WcnWd4tuINlIUOwPL-w&si=ZvTth_eYmy4XO7V5](https://youtube.com/playlist?list=PL6JFtcwcubrSg5WcnWd4tuINlIUOwPL-w&si=ZvTth_eYmy4XO7V5)
