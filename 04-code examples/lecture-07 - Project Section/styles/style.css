@@ -6,7 +6,7 @@
 
 body {
   background-color: rgb(217, 217, 217);
-  font-family: 'Noto Serif Georgian', serif;
+  font-family: "Noto Serif Georgian", serif;
   min-height: 100vh;
   display: flex;
   align-items: center;
@@ -74,4 +74,24 @@ body {
   text-decoration: underline;
   font-weight: 500;
   color: rgb(84, 104, 231);
+}
+
+@media (max-width: 1110px) {
+  .main-container {
+    align-items: center;
+  }
+  .container {
+    flex-direction: column;
+  }
+  .image-container {
+    width: 100%;
+  }
+
+  .text-container {
+    width: 100%;
+    justify-content: center;
+  }
+  .text-container .text-wrapper {
+    max-width: none;
+  }
 }
